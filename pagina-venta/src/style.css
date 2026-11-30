@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* Identidad provisional: tinta azul pizarra, coral "guayaba" para acciones,
+   amarillo "mango" para resaltar, verde hoja para estados OK. */
+@theme {
+  --color-ink: #1c2b36;
+  --color-ink-soft: #2a3d4a;
+  --color-paper: #f6f5f0;
+  --color-card: #ffffff;
+  --color-line: #e4e2da;
+  --color-muted: #5b6872;
+  --color-guayaba: #e8553e;
+  --color-guayaba-dark: #c8412c;
+  --color-mango: #f4b23e;
+  --color-mango-soft: #fdf0d3;
+  --color-hoja: #2f8f6b;
+  --color-hoja-soft: #e2f2ea;
+  --color-cielo: #3f7cc9;
+
+  --font-display: "Bricolage Grotesque", "Figtree", system-ui, sans-serif;
+  --font-sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; letter-spacing: -0.02em; }
+.eyebrow { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.wrap {
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.tnum { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 3px solid var(--color-mango); outline-offset: 2px; border-radius: 6px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+@keyframes floaty { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
+.floaty { animation: floaty 5s ease-in-out infinite; }
+@keyframes pulse-dot { 0% { box-shadow: 0 0 0 0 rgb(47 143 107 / .5) } 100% { box-shadow: 0 0 0 10px rgb(47 143 107 / 0) } }
+.live-dot { animation: pulse-dot 1.6s ease-out infinite; }
+
+/* Encabezado fijo respetando el área segura del teléfono */
+header.sticky { top: env(safe-area-inset-top, 0px); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 50; background: var(--color-paper); }
