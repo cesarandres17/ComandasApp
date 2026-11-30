@@ -1,0 +1,10 @@
+{
+  // Despliegue en Cloudflare Workers como sitio estático.
+  // Construir primero con `npm run build` (genera ./dist).
+  "name": "comandas",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
