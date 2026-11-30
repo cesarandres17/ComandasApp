@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import Person from './Person.vue'
 import { fotos } from '../fotos'
+import motoFoto from '../assets/fotos/domiciliario-moto.webp'
 const pasos = [
   { t: 'Pedido recibido', h: '7:02 p. m.', done: true },
   { t: 'En preparación', h: '7:05 p. m.', done: true },
@@ -30,7 +31,7 @@ const pasos = [
         </div>
       </div>
 
-      <div class="relative mx-auto flex w-full max-w-[460px] justify-center">
+      <div class="relative mx-auto flex w-full max-w-[460px] justify-center sm:max-w-[560px] sm:justify-start">
         <!-- burbuja whatsapp -->
         <div class="absolute -left-2 top-0 z-10 w-[250px] rounded-2xl rounded-tl-sm bg-[#dcf8c6] p-3.5 text-sm text-ink shadow-2xl sm:-left-10">
           <p class="text-xs font-bold text-[#128c4b]">WhatsApp · Asadero Don Chepe</p>
@@ -38,8 +39,11 @@ const pasos = [
           <p class="mt-1 break-all text-cielo underline">sazon.co/sigue/312</p>
           <p class="mt-1 text-right text-[10px] text-ink/50">7:26 p. m. ✓✓</p>
         </div>
+        <!-- domiciliario en moto, junto al celular -->
+        <img :src="motoFoto" alt="Domiciliario sonriente en su moto con pedidos, mostrando el celular" class="pointer-events-none absolute -bottom-6 right-0 z-20 hidden w-[270px] drop-shadow-[0_20px_30px_rgba(0,0,0,.45)] sm:block lg:-right-10 lg:w-[300px]" />
+        <div aria-hidden="true" class="absolute bottom-0 right-4 hidden h-64 w-64 rounded-full bg-mango/20 blur-3xl sm:block"></div>
         <!-- teléfono -->
-        <div class="mt-36 w-[290px] rounded-[38px] border-[8px] border-[#0f1a21] bg-card p-4 text-ink shadow-2xl">
+        <div class="relative z-10 mt-36 w-[290px] sm:ml-6 rounded-[38px] border-[8px] border-[#0f1a21] bg-card p-4 text-ink shadow-2xl">
           <p class="text-xs font-semibold text-muted">Seguimiento de tu pedido</p>
           <p class="font-display text-lg font-bold">Pedido #312</p>
           <!-- mapa -->
