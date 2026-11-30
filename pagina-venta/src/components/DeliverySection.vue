@@ -12,7 +12,7 @@ const pasos = [
 </script>
 
 <template>
-  <section class="bg-ink py-20 text-white md:py-28">
+  <section class="relative overflow-hidden bg-ink py-20 text-white md:py-28">
     <div class="wrap grid items-center gap-14 lg:grid-cols-[1fr_1fr]">
       <div class="min-w-0">
         <p class="eyebrow text-mango">Domicilios con seguimiento</p>
@@ -39,9 +39,6 @@ const pasos = [
           <p class="mt-1 break-all text-cielo underline">sazon.co/sigue/312</p>
           <p class="mt-1 text-right text-[10px] text-ink/50">7:26 p. m. ✓✓</p>
         </div>
-        <!-- domiciliario en moto, junto al celular -->
-        <img :src="motoFoto" alt="Domiciliario sonriente en su moto con pedidos, mostrando el celular" class="pointer-events-none absolute -bottom-6 right-0 z-20 hidden w-[270px] drop-shadow-[0_20px_30px_rgba(0,0,0,.45)] sm:block lg:-right-10 lg:w-[300px]" />
-        <div aria-hidden="true" class="absolute bottom-0 right-4 hidden h-64 w-64 rounded-full bg-mango/20 blur-3xl sm:block"></div>
         <!-- teléfono -->
         <div class="relative z-10 mt-36 w-[290px] sm:ml-6 rounded-[38px] border-[8px] border-[#0f1a21] bg-card p-4 text-ink shadow-2xl">
           <p class="text-xs font-semibold text-muted">Seguimiento de tu pedido</p>
@@ -67,5 +64,7 @@ const pasos = [
         </div>
       </div>
     </div>
+    <!-- domiciliario en moto saliendo por el borde derecho -->
+    <img :src="motoFoto" alt="Domiciliario en moto con la maleta de pedidos" class="pointer-events-none absolute bottom-0 right-0 hidden h-[78%] max-h-[600px] w-auto xl:block" />
   </section>
 </template>
