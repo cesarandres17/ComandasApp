@@ -65,6 +65,6 @@ const pasos = [
       </div>
     </div>
     <!-- domiciliario en moto, abajo a la derecha de la sección -->
-    <img :src="motoFoto" alt="Domiciliario sonriente en su moto con pedidos, mostrando el celular" class="pointer-events-none absolute bottom-0 right-0 hidden h-[400px] w-auto drop-shadow-[0_18px_28px_rgba(0,0,0,.35)] xl:block 2xl:right-[4%] 2xl:h-[460px]" />
+    <img :src="motoFoto" alt="Domiciliario sonriente en su moto con pedidos, mostrando el celular" class="pointer-events-none absolute bottom-0 right-0 z-0 hidden h-[88%] max-h-[470px] w-auto drop-shadow-[0_18px_28px_rgba(0,0,0,.35)] xl:block 2xl:max-h-[740px]" />
   </section>
 </template>
