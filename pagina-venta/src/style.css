@@ -55,3 +55,10 @@ h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; letter-spacin
 /* Encabezado fijo respetando el área segura del teléfono */
 header.sticky { top: env(safe-area-inset-top, 0px); }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 50; background: var(--color-paper); }
+
+/* Fondo tipo chat con un patrón suave */
+.wa-fondo {
+  background-color: #efeae2;
+  background-image: radial-gradient(rgb(0 0 0 / .045) 1.2px, transparent 1.3px);
+  background-size: 14px 14px;
+}
