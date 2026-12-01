@@ -8,4 +8,4 @@ duena.jpg         Israel Torres          Pexels    https://www.pexels.com/photo/
 domiciliario.jpg  Alexander Bücker       Unsplash  https://unsplash.com/photos/mdp72jksLQ8
 chef.jpg          Peter Muniz            Unsplash  https://unsplash.com/photos/-2dPh4bpum8
 equipo.jpg        Jonathan Zaragoza      Pexels    https://www.pexels.com/photo/friendly-cafe-staff-standing-at-modern-coffee-counter-36741779/
-domiciliario-moto.webp  Imagen enviada por el equipo (verificar licencia antes de publicar)
+domiciliario-moto.webp  Imagen enviada por el equipo (verificar licencia; se le quitó el fondo blanco)

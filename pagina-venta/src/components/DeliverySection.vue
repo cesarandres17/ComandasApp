@@ -31,7 +31,7 @@ const pasos = [
         </div>
       </div>
 
-      <div class="relative mx-auto flex w-full max-w-[460px] justify-center sm:max-w-[560px] sm:justify-start">
+      <div class="relative mx-auto flex w-full max-w-[460px] justify-center sm:max-w-[560px] xl:justify-start">
         <!-- burbuja whatsapp -->
         <div class="absolute -left-2 top-0 z-10 w-[250px] rounded-2xl rounded-tl-sm bg-[#dcf8c6] p-3.5 text-sm text-ink shadow-2xl sm:-left-10">
           <p class="text-xs font-bold text-[#128c4b]">WhatsApp · Asadero Don Chepe</p>
@@ -64,7 +64,7 @@ const pasos = [
         </div>
       </div>
     </div>
-    <!-- domiciliario en moto saliendo por el borde derecho -->
-    <img :src="motoFoto" alt="Domiciliario en moto con la maleta de pedidos" class="pointer-events-none absolute bottom-0 right-0 hidden h-[78%] max-h-[600px] w-auto xl:block" />
+    <!-- domiciliario en moto, abajo a la derecha de la sección -->
+    <img :src="motoFoto" alt="Domiciliario sonriente en su moto con pedidos, mostrando el celular" class="pointer-events-none absolute bottom-0 right-0 hidden h-[400px] w-auto drop-shadow-[0_18px_28px_rgba(0,0,0,.35)] xl:block 2xl:right-[4%] 2xl:h-[460px]" />
   </section>
 </template>
